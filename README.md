@@ -1,6 +1,6 @@
 # NASA International Space Apps Challenge
 
-CAD and assembly models developed for a NASA International Space Apps Challenge project.
+SolidWorks CAD parts and assemblies created for a NASA International Space Apps Challenge project.
 
 ## Contents
 
